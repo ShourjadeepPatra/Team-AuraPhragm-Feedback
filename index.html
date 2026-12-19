@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<title>AuraPhragm Feedback</title>
+<meta name="description" content="Rate AuraPhragm and tell us how to make it better."/>
+<meta name="theme-color" content="#0F62FE"/>
+<meta name="mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-title" content="Feedback"/>
+<link rel="manifest" href="manifest.webmanifest"/><link rel="icon" type="image/svg+xml" href="icon.svg"/>
+<link rel="apple-touch-icon" href="apple-touch-icon.png"/><link rel="stylesheet" href="styles.css"/></head>
+<body>
+<header class="top"><img src="icon.svg" alt="" width="36" height="36"/><div><b>AuraPhragm</b><small>Feedback Studio</small></div>
+<span id="net" class="pill" role="status">Online</span><button id="pal" class="ico" aria-label="Change colour palette">🎨</button><button id="theme" class="ico" aria-label="Toggle dark mode">◐</button><button id="install" class="btn sm" hidden>Install</button></header>
+<main id="app"></main>
+<nav class="tabs" aria-label="Sections"><a href="#rate" data-t="rate">★<span>Rate</span></a><a href="#history" data-t="history">🗂<span>My feedback</span></a><a href="#insights" data-t="insights">📊<span>Insights</span></a></nav>
+<div id="modal" class="modal" hidden></div><div id="toast" class="toast" role="status" aria-live="polite"></div>
+<canvas id="fx"></canvas><script src="config.js"></script><script src="app.js"></script></body></html>
